@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>تحويل العملات</title>
+    <style>
+        body { font-family: Arial, sans-serif; display: flex; justify-content: center;
+            align-items: center; height: 100vh; background-color: #f0f0f0; }
+        .converter { border: 1px solid #ccc; padding: 20px; border-radius: 5px; background-color: #fff; }
+        .converter input, .converter select { margin-bottom: 10px; padding: 10px; width: 90%; }
+    </style>
+</head>
+<body>
+    <div class="converter">
+        <input type="number" id="amount" placeholder="المبلغ">
+        <select id="fromCurrency">
+            <option value="USD">دولار أمريكي</option>
+            <option value="EUR">يورو</option>
+            <option value="SAR">ريال سعودي</option>
+        </select>
+        <select id="toCurrency">
+            <option value="USD">دولار أمريكي</option>
+            <option value="EUR">يورو</option>
+            <option value="SAR">ريال سعودي</option>
+        </select>
+        <button onclick="convertCurrency()">تحويل</button>
+        <div id="result"></div>
+    </div>
+
+    <script src="l.js"></script>
+</body>
+</html>
